@@ -94,7 +94,6 @@ OPENROUTER_API_KEY=sk-or-...  # Fallback 2
 ## Project Structure
 
 ```
-```
 ├── app/
 │   ├── main.py              # FastAPI entry point (predict → report)
 │   ├── api/schemas.py       # Pydantic request/response models
@@ -131,8 +130,6 @@ OPENROUTER_API_KEY=sk-or-...  # Fallback 2
 
 Returns risk category, probability, 7 SHAP explanations, and an LLM-generated report.
 
-Interactive docs at http://127.0.0.1:8000/docs.
-
 ## Docker
 
 ```bash
@@ -145,11 +142,6 @@ docker run --env-file .env -p 8000:8000 loan-underwriter
 ```bash
 pytest tests/ -v
 ```
-
-## Design Decisions
-
-See [.progress/DESIGN_DECISIONS.md](.progress/DESIGN_DECISIONS.md)
-
 
 ## Tech Stack
 
